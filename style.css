@@ -20,7 +20,7 @@ p1 {
 
 h1 {
     color: #CAF6FF;
-    margin: 20px;
+    margin: 10px;
 }
 
 h2 {
@@ -30,6 +30,8 @@ h2 {
     font-weight: 300;
 }
 
-   
+class:image {
+  width:70%;
+}
    
  
